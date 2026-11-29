@@ -1,5 +1,5 @@
 # ielts_web
-IELTS Academic. Exam trainer — site (GitHub Pages)
+IELTS Reading. Exam trainer — site (GitHub Pages)
 
 - [Privacy Policy](privacy_policy.html)
 
